@@ -38,5 +38,4 @@ CSV Sources (users, onboarding, transactions)
 
 ---
 
-## 📁 Project Structure
 
